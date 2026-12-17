@@ -5,16 +5,16 @@
   left: 0;
   width: 100%;
   z-index: 100;
-  background: rgba(247, 248, 246, 0.86);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: saturate(120%) blur(14px);
   -webkit-backdrop-filter: saturate(120%) blur(14px);
-  border-bottom: 1px solid rgba(15, 34, 48, 0.06);
+  border-bottom: 1px solid rgba(38, 30, 33, 0.06);
   transition: box-shadow var(--transition), background-color var(--transition);
 }
 
 .site-header.scrolled {
-  box-shadow: 0 4px 24px rgba(15, 34, 48, 0.05);
-  background: rgba(247, 248, 246, 0.96);
+  box-shadow: 0 4px 24px rgba(38, 30, 33, 0.05);
+  background: rgba(255, 255, 255, 0.98);
 }
 
 .header-inner {
@@ -35,27 +35,27 @@
   flex-shrink: 0;
 }
 
-.brand-mark {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--accent);
-}
-
-.brand-mark svg {
+.brand-logo {
   display: block;
-  width: 32px;
-  height: 32px;
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 3px;
 }
 
 .brand-name {
-  font-family: 'Space Grotesk', system-ui, sans-serif;
-  font-size: 22px;
-  font-weight: 700;
-  letter-spacing: -0.01em;
+  font-family: 'Manrope', 'Inter', system-ui, sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
   color: var(--ink);
   line-height: 1;
-  text-transform: lowercase;
+}
+
+.brand-accent {
+  color: var(--accent);
 }
 
 .menu-toggle {
@@ -72,7 +72,7 @@
 }
 
 .menu-toggle:hover {
-  background: rgba(15, 34, 48, 0.04);
+  background: rgba(38, 30, 33, 0.04);
 }
 
 .menu-icon {
@@ -246,7 +246,7 @@
     top: calc(100% + 1px);
     left: 0;
     width: 100%;
-    background: rgba(247, 248, 246, 0.98);
+    background: rgba(248, 248, 248, 0.98);
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
     border-bottom: 1px solid var(--line);

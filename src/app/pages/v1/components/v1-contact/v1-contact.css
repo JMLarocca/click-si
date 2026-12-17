@@ -1,6 +1,6 @@
 /* Contact */
 .contact {
-  background: #fbfcfb;
+  background: #FAF7F5;
 }
 
 .contact-layout {
@@ -64,7 +64,7 @@
   letter-spacing: -0.02em;
   line-height: 1.2;
   text-decoration: none;
-  border-bottom: 2px solid #cde3df;
+  border-bottom: 2px solid #E6DDDA;
   padding-bottom: 4px;
   transition: color var(--transition), border-color var(--transition);
   word-break: break-word;
@@ -88,7 +88,7 @@
 }
 
 .contact-card-aside {
-  background: #f3f7f6;
+  background: #F5F0ED;
   border-left: 1px solid var(--line-light);
   padding: 40px 28px;
   display: flex;
@@ -104,7 +104,7 @@
   font-weight: 700;
   line-height: 1;
   letter-spacing: -0.03em;
-  color: #d5e3e0;
+  color: #C9A66B;
   writing-mode: vertical-rl;
   transform: rotate(180deg);
   align-self: flex-end;
@@ -117,7 +117,7 @@
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #6a8a85;
+  color: #7A6B70;
   line-height: 1.7;
   max-width: 140px;
 }
@@ -203,7 +203,7 @@
     top: calc(100% + 1px);
     left: 0;
     width: 100%;
-    background: rgba(247, 248, 246, 0.98);
+    background: rgba(248, 248, 248, 0.98);
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
     border-bottom: 1px solid var(--line);

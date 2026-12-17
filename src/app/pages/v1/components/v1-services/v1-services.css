@@ -52,7 +52,7 @@
   font-family: 'Space Grotesk', system-ui, sans-serif;
   font-size: 13px;
   font-weight: 600;
-  color: #96a6a3;
+  color: #7A6B70;
   letter-spacing: 0.06em;
   padding-top: 4px;
 }
@@ -156,7 +156,7 @@
     top: calc(100% + 1px);
     left: 0;
     width: 100%;
-    background: rgba(247, 248, 246, 0.98);
+    background: rgba(248, 248, 248, 0.98);
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
     border-bottom: 1px solid var(--line);

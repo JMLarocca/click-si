@@ -3,7 +3,7 @@
   position: relative;
   padding-top: 142px;
   padding-bottom: 72px;
-  background: #f6f8f7;
+  background: #FAF7F5;
   overflow: hidden;
   border-bottom: 1px solid var(--line-light);
 }
@@ -12,8 +12,8 @@
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(to right, rgba(15, 34, 48, 0.025) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(15, 34, 48, 0.025) 1px, transparent 1px);
+    linear-gradient(to right, rgba(38, 30, 33, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(38, 30, 33, 0.025) 1px, transparent 1px);
   background-size: 56px 56px;
   mask-image: radial-gradient(ellipse 70% 80% at 30% 40%, black 30%, transparent 100%);
   -webkit-mask-image: radial-gradient(ellipse 70% 80% at 30% 40%, black 30%, transparent 100%);
@@ -70,7 +70,7 @@
 }
 
 .hero-title-accent {
-  color: #168a7d;
+  color: #6D2C44;
 }
 
 .hero-lead {
@@ -171,7 +171,7 @@
 }
 
 .v-cell-accent {
-  background: #163a45;
+  background: #6D2C44;
   color: #ffffff;
   padding: 28px;
   display: flex;
@@ -181,7 +181,7 @@
 }
 
 .v-cell-photo {
-  background: #d9e2e0;
+  background: #EADFD9;
 }
 
 .v-cell-photo img {
@@ -198,7 +198,7 @@
 }
 
 .v-cell-soft {
-  background: #e9f3f1;
+  background: #F4E9ED;
   color: var(--accent-dark);
   padding: 28px;
   display: flex;
@@ -224,7 +224,7 @@
   flex-shrink: 0;
 }
 
-.v-cell-accent .v-icon { color: #7fdace; }
+.v-cell-accent .v-icon { color: #C9A66B; }
 .v-cell-soft .v-icon { color: var(--accent); }
 .v-cell-outline .v-icon { color: var(--accent-dark); }
 
@@ -244,7 +244,7 @@
   border: 1px solid var(--line);
   padding: 18px 24px 16px;
   min-width: 130px;
-  box-shadow: 0 12px 30px rgba(15, 34, 48, 0.06);
+  box-shadow: 0 12px 30px rgba(38, 30, 33, 0.06);
 }
 
 .badge-top {
@@ -417,7 +417,7 @@
     top: calc(100% + 1px);
     left: 0;
     width: 100%;
-    background: rgba(247, 248, 246, 0.98);
+    background: rgba(248, 248, 248, 0.98);
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
     border-bottom: 1px solid var(--line);

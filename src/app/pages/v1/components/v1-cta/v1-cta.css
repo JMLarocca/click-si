@@ -1,6 +1,6 @@
 /* CTA banner */
 .cta-banner {
-  background: #163a45;
+  background: #6D2C44;
   color: #fff;
   padding: 72px 0;
   position: relative;
@@ -41,11 +41,11 @@
 }
 
 .section-label-light {
-  color: #8fd6cd;
+  color: #C9A66B;
 }
 
 .section-label-light::before {
-  background: #5dc9ba;
+  background: #C9A66B;
 }
 
 .cta-title {
@@ -64,7 +64,7 @@
   margin-top: 18px;
   font-size: 17px;
   line-height: 1.8;
-  color: #b9cfcb;
+  color: #D9C6C2;
   max-width: 560px;
 }
 
@@ -159,7 +159,7 @@
     top: calc(100% + 1px);
     left: 0;
     width: 100%;
-    background: rgba(247, 248, 246, 0.98);
+    background: rgba(248, 248, 248, 0.98);
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
     border-bottom: 1px solid var(--line);

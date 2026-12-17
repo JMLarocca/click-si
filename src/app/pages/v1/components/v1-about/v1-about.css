@@ -27,7 +27,7 @@
   right: 0;
   bottom: 0;
   left: 28px;
-  border: 1px solid #cfdad8;
+  border: 1px solid #E6DDDA;
   border-radius: 2px;
   z-index: 0;
 }
@@ -41,14 +41,14 @@
   position: relative;
   z-index: 1;
   filter: saturate(0.1) brightness(0.98) contrast(1.02);
-  background: #d8e1df;
+  background: #EADFD9;
 }
 
 .about-experience-badge {
   position: absolute;
   left: -24px;
   bottom: 56px;
-  background: #163a45;
+  background: #6D2C44;
   color: #fff;
   padding: 24px 28px 22px;
   z-index: 2;
@@ -70,7 +70,7 @@
   margin-top: 10px;
   font-size: 13px;
   line-height: 1.6;
-  color: #b7d3ce;
+  color: #C9A66B;
   font-weight: 500;
 }
 
@@ -128,7 +128,7 @@
   left: 3px;
   width: 4px;
   height: 4px;
-  background: #a8ddd6;
+  background: #C9A66B;
   border-radius: 1px;
 }
 
@@ -228,7 +228,7 @@
     top: calc(100% + 1px);
     left: 0;
     width: 100%;
-    background: rgba(247, 248, 246, 0.98);
+    background: rgba(248, 248, 248, 0.98);
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
     border-bottom: 1px solid var(--line);
