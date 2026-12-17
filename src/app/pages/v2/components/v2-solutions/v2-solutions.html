@@ -1,0 +1,50 @@
+  <!-- SOLUCIONES / PROPUESTA DE VALOR -->
+  <section class="section solutions" id="soluciones" aria-labelledby="soluciones-title">
+    <div class="container solutions-layout">
+      <div class="solutions-intro">
+        <p class="eyebrow">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span>Soluciones</span>
+        </p>
+        <h2 class="section-title" id="soluciones-title">
+          Más que software,
+          <span class="text-accent">un aliado tecnológico.</span>
+        </h2>
+        <p class="section-lead">
+          Entendemos que cada empresa es única. Por eso diseñamos soluciones personalizadas
+          que resuelven problemas reales y generan valor a largo plazo.
+        </p>
+
+        <div class="solutions-list">
+          @for (item of solutions(); track item.title) {
+            <div class="solution-item">
+              <div class="solution-marker" aria-hidden="true">
+                <span class="icon icon-arrow-up-right"><svg viewBox="0 0 24 24" fill="none" width="1em" height="1em" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              </div>
+              <div>
+                <h3 class="solution-title">{{ item.title }}</h3>
+                <p class="solution-text">{{ item.description }}</p>
+              </div>
+            </div>
+          }
+        </div>
+      </div>
+
+      <div class="solutions-visual">
+        <div class="process-card">
+          <p class="process-label">Nuestra forma de trabajar</p>
+          <div class="process-steps">
+            @for (step of steps(); track step.number) {
+              <div class="process-step">
+                <span class="step-number">{{ step.number }}</span>
+                <div class="step-body">
+                  <h3 class="step-title">{{ step.title }}</h3>
+                  <p class="step-text">{{ step.description }}</p>
+                </div>
+              </div>
+            }
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>

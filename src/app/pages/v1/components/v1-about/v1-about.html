@@ -1,0 +1,53 @@
+  <section class="about section" id="nosotros" aria-labelledby="nosotros-title">
+    <div class="container about-layout">
+      <div class="about-visual">
+        <div class="about-photo-frame">
+          <img
+            src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=75"
+            alt="Espacio de trabajo profesional y luminoso"
+            class="about-photo"
+            loading="lazy"
+            width="1000"
+            height="1200"
+          >
+          <div class="about-experience-badge">
+            <span class="exp-number">+30</span>
+            <span class="exp-label">años de<br>trayectoria</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <p class="section-label"><span>Quiénes somos</span></p>
+        <h2 class="section-heading" id="nosotros-title">Experiencia que se nota en cada proyecto.</h2>
+        <div class="about-text">
+          <p>
+            Somos una empresa con más de 30 años de trayectoria en el desarrollo de software a medida.
+            Nacimos con la convicción de que la tecnología debe adaptarse a las personas, y no al revés.
+          </p>
+          <p>
+            A lo largo de los años hemos acompañado a organizaciones de distintos rubros, ofreciendo
+            soluciones innovadoras y personalizadas que responden a necesidades reales. Desde aplicaciones
+            de escritorio hasta plataformas web y administración de redes, nuestra experiencia abarca
+            múltiples tecnologías y desafíos.
+          </p>
+          <p>
+            Creemos en el trabajo bien hecho, en la comunicación clara y en construir relaciones de
+            confianza que perduren en el tiempo.
+          </p>
+        </div>
+
+        <div class="pillars">
+          @for (pillar of pillars(); track pillar.title) {
+            <div class="pillar">
+              <div class="pillar-marker" aria-hidden="true"></div>
+              <div class="pillar-body">
+                <h3 class="pillar-title">{{ pillar.title }}</h3>
+                <p class="pillar-text">{{ pillar.description }}</p>
+              </div>
+            </div>
+          }
+        </div>
+      </div>
+    </div>
+  </section>

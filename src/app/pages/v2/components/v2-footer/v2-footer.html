@@ -1,0 +1,31 @@
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <div class="footer-brand-row">
+        <img src="assets/image/click-si.png" alt="Click-SI" class="footer-logo" width="40" height="40" />
+        <span class="footer-brand-name">Click<span class="brand-accent">-SI</span></span>
+      </div>
+      <p class="footer-tagline">Soluciones informáticas a medida.<br />Más de 30 años impulsando empresas.</p>
+    </div>
+
+    <div class="footer-nav-col">
+      <p class="footer-col-title">Secciones</p>
+      <ul class="footer-nav">
+        @for (item of navItems(); track item.id) {
+          <li><a [href]="'#' + item.id" (click)="onNavigate($event, item.id)">{{ item.label }}</a></li>
+        }
+      </ul>
+    </div>
+
+    <div class="footer-contact-col">
+      <p class="footer-col-title">Contacto</p>
+      <a class="footer-email" href="mailto:info@clicksi.com.ar">info&#64;clicksi.com.ar</a>
+      <p class="footer-location">Argentina</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p class="footer-copy">&copy; {{ year() }} Click-SI Soluciones Informáticas. Todos los derechos reservados.</p>
+    <a class="footer-version-link" routerLink="/">Ver versiones</a>
+  </div>
+</footer>

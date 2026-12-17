@@ -1,0 +1,37 @@
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand-col">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="12" height="12" rx="2" fill="#1A9A8C"/>
+            <rect x="18" y="2" width="12" height="12" rx="2" fill="#1A9A8C" fill-opacity="0.35"/>
+            <rect x="2" y="18" width="12" height="12" rx="2" fill="#1A9A8C" fill-opacity="0.35"/>
+            <rect x="18" y="18" width="12" height="12" rx="2" fill="#1A9A8C"/>
+          </svg>
+        </span>
+        <span class="brand-name">clicksi</span>
+      </div>
+      <p class="footer-tagline">Desarrollo de software a medida.<br>Más de 30 años de experiencia.</p>
+    </div>
+
+    <div class="footer-nav-col">
+      <p class="footer-col-title">Navegación</p>
+      <ul class="footer-nav">
+        <li><a href="#inicio" (click)="onNavigate($event,'inicio')">Inicio</a></li>
+        <li><a href="#servicios" (click)="onNavigate($event,'servicios')">Servicios</a></li>
+        <li><a href="#nosotros" (click)="onNavigate($event,'nosotros')">Nosotros</a></li>
+        <li><a href="#contacto" (click)="onNavigate($event,'contacto')">Contacto</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact-col">
+      <p class="footer-col-title">Contacto</p>
+      <a class="footer-email" href="mailto:info@clicksi.com.ar">info&#64;clicksi.com.ar</a>
+      <p class="footer-location">Argentina</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p class="footer-copy">&copy; {{ year() }} Clicksi. Todos los derechos reservados.</p>
+  </div>
+</footer>

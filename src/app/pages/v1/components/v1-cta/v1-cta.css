@@ -1,0 +1,378 @@
+/* CTA banner */
+.cta-banner {
+  background: #163a45;
+  color: #fff;
+  padding: 72px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-banner::before {
+  content: '';
+  position: absolute;
+  top: -120px;
+  right: -80px;
+  width: 340px;
+  height: 340px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.cta-banner::after {
+  content: '';
+  position: absolute;
+  top: -40px;
+  right: 10px;
+  width: 220px;
+  height: 220px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.cta-banner-inner {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+  position: relative;
+  z-index: 1;
+}
+
+.section-label-light {
+  color: #8fd6cd;
+}
+
+.section-label-light::before {
+  background: #5dc9ba;
+}
+
+.cta-title {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-size: clamp(1.9rem, 4vw, 3rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+  max-width: 700px;
+  text-wrap: balance;
+}
+
+.cta-lead {
+  margin-top: 18px;
+  font-size: 17px;
+  line-height: 1.8;
+  color: #b9cfcb;
+  max-width: 560px;
+}
+
+.cta-banner-action {
+  flex-shrink: 0;
+  padding-bottom: 6px;
+}
+
+.btn-large {
+  padding: 16px 32px;
+  font-size: 16px;
+}
+
+/* Responsive */
+@media (max-width: 1180px) {
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 10px;
+  }
+  .service-card {
+    padding-right: 28px;
+    margin-right: 28px;
+  }
+}
+
+@media (max-width: 1020px) {
+  .hero-inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  .hero-copy {
+    max-width: 680px;
+    padding-bottom: 0;
+  }
+  .hero-visual {
+    max-width: 760px;
+    padding: 10px 0 0;
+  }
+  .about-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 44px;
+  }
+  .about-visual {
+    max-width: 680px;
+  }
+  .about-photo {
+    height: 480px;
+  }
+  .about-experience-badge {
+    left: -10px;
+  }
+  .contact-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+}
+
+@media (max-width: 900px) {
+  .section-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+  .section-lead-side {
+    margin-top: 20px;
+    max-width: 640px;
+    padding-bottom: 0;
+  }
+  .cta-banner-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .cta-banner-action {
+    padding-bottom: 0;
+  }
+  .footer-inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 40px;
+  }
+  .footer-brand-col {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 800px) {
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .main-nav {
+    position: absolute;
+    top: calc(100% + 1px);
+    left: 0;
+    width: 100%;
+    background: rgba(247, 248, 246, 0.98);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+    padding: 10px 0 20px;
+    display: none;
+  }
+
+  .site-header.menu-open .main-nav {
+    display: block;
+  }
+
+  .nav-list {
+    width: min(100% - 48px, 1160px);
+    margin-inline: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  .nav-list li {
+    width: 100%;
+  }
+
+  .nav-link {
+    display: block;
+    width: 100%;
+    padding: 14px 0;
+    font-size: 16px;
+    border-bottom: 1px solid var(--line-light);
+  }
+
+  .nav-list li:last-of-type .nav-link {
+    border-bottom: none;
+  }
+
+  .nav-link::after {
+    display: none;
+  }
+
+  .nav-cta-item {
+    margin-left: 0;
+    margin-top: 14px;
+  }
+
+  .nav-cta {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero {
+    padding-top: 122px;
+    padding-bottom: 52px;
+  }
+
+  .visual-grid {
+    grid-template-rows: 190px 190px;
+  }
+
+  .scroll-hint {
+    display: none;
+  }
+
+  .contact-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contact-card-aside {
+    border-left: none;
+    border-top: 1px solid var(--line-light);
+    padding: 24px 28px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .aside-big {
+    writing-mode: horizontal-tb;
+    transform: none;
+    font-size: 28px;
+    margin-top: 0;
+    align-self: auto;
+  }
+}
+
+@media (max-width: 680px) {
+  .section {
+    padding: 72px 0;
+  }
+
+  .services-grid {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0;
+  }
+
+  .service-card {
+    padding: 28px 0;
+    margin-right: 0;
+    border-bottom: 1px solid var(--line-light);
+  }
+
+  .service-card:last-child {
+    border-bottom: none;
+  }
+
+  .service-title,
+  .service-description {
+    max-width: none;
+  }
+
+  .visual-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 160px 160px;
+    gap: 10px;
+  }
+
+  .v-cell-accent,
+  .v-cell-soft,
+  .v-cell-outline {
+    padding: 20px;
+  }
+
+  .v-label {
+    font-size: 16px;
+  }
+
+  .visual-badge {
+    right: -4px;
+    bottom: -10px;
+    padding: 14px 18px 12px;
+    min-width: 110px;
+  }
+
+  .badge-main {
+    font-size: 28px;
+  }
+
+  .hero-trust {
+    gap: 20px;
+  }
+
+  .trust-divider {
+    display: none;
+  }
+
+  .trust-item {
+    min-width: 80px;
+  }
+
+  .about-photo-frame {
+    padding: 0 16px 16px 0;
+  }
+
+  .about-photo-frame::before {
+    top: 16px;
+    left: 16px;
+  }
+
+  .about-photo {
+    height: 380px;
+  }
+
+  .about-experience-badge {
+    left: -4px;
+    bottom: 36px;
+    padding: 18px 22px 16px;
+    min-width: 140px;
+  }
+
+  .exp-number {
+    font-size: 38px;
+  }
+
+  .contact-card-inner {
+    padding: 32px 24px;
+  }
+
+  .footer-inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .footer-brand-col {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 420px) {
+  .hero-actions {
+ 
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    justify-content: center;
+  }
+
+  .visual-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: 160px 220px 140px 140px;
+  }
+
+  .visual-badge {
+    right: 10px;
+    bottom: -10px;
+  }
+
+  .about-photo {
+    height: 320px;
+  }
+
+  .contact-card-aside {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

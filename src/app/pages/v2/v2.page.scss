@@ -1,0 +1,13 @@
+@use './styles/shared' as *;
+
+:host {
+  display: block;
+}
+
+.v2-page {
+  font-family: 'Inter', 'Manrope', system-ui, -apple-system, sans-serif;
+  color: #292929;
+  background: #ffffff;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}

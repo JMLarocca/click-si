@@ -1,0 +1,85 @@
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="hero-orb hero-orb-1"></span>
+      <span class="hero-orb hero-orb-2"></span>
+      <span class="hero-grid"></span>
+    </div>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span>Soluciones informáticas a medida</span>
+        </p>
+        <h1 class="hero-title">
+          Tecnología que impulsa
+          <span class="hero-title-highlight">el crecimiento de tu empresa.</span>
+        </h1>
+        <p class="hero-lead">
+          En Click-SI desarrollamos software y soluciones tecnológicas personalizadas.
+          Más de 30 años de experiencia acompañando a empresas con innovación, compromiso y confianza.
+        </p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#contacto" (click)="onNavigate($event, 'contacto')">
+            <span>Conversemos sobre tu proyecto</span>
+            <span class="icon icon-arrow-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="1em" height="1em" aria-hidden="true"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+          <a class="btn-secondary" href="#servicios" (click)="onNavigate($event, 'servicios')">
+            <span>Conocer servicios</span>
+          </a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item">
+            <span class="trust-value">+30</span>
+            <span class="trust-label">Años de trayectoria</span>
+          </div>
+          <div class="trust-sep" aria-hidden="true"></div>
+          <div class="trust-item">
+            <span class="trust-value">100%</span>
+            <span class="trust-label">Soluciones a medida</span>
+          </div>
+          <div class="trust-sep" aria-hidden="true"></div>
+          <div class="trust-item">
+            <span class="trust-value">Integral</span>
+            <span class="trust-label">Desarrollo y soporte</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image-frame">
+          <div class="hero-image-main">
+            <img
+              src="assets/image/equipo-clicksi.png"
+              alt="Soluciones tecnológicas de Click-SI"
+              class="hero-photo"
+              width="640"
+              height="640"
+              fetchpriority="high"
+              decoding="async"
+            />
+            <div class="hero-image-overlay" aria-hidden="true"></div>
+          </div>
+          <div class="hero-float-card hero-float-card-top">
+            <span class="float-icon"><span class="icon icon-verified" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="1em" height="1em" aria-hidden="true"><path d="M9 12.75 11.25 15 15 9.75M3.75 12c0-1.45.78-2.72 1.95-3.4a3.93 3.93 0 0 1 1.4-3.4 3.93 3.93 0 0 1 3.9-.65 3.93 3.93 0 0 1 3.9.65 3.93 3.93 0 0 1 1.4 3.4 3.93 3.93 0 0 1 1.95 3.4 3.93 3.93 0 0 1-1.95 3.4 3.93 3.93 0 0 1-1.4 3.4 3.93 3.93 0 0 1-3.9.65 3.93 3.93 0 0 1-3.9-.65 3.93 3.93 0 0 1-1.4-3.4A3.92 3.92 0 0 1 3.75 12Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+            <div>
+              <span class="float-title">Experiencia real</span>
+              <span class="float-text">Más de 3 décadas en el sector</span>
+            </div>
+          </div>
+          <div class="hero-float-card hero-float-card-bottom">
+            <span class="float-icon float-icon-soft"><span class="icon icon-code" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="1em" height="1em" aria-hidden="true"><path d="m8 9-3 3 3 3m8-6 3 3-3 3M13 7l-2 10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+            <div>
+              <span class="float-title">Software a medida</span>
+              <span class="float-text">Pensado para tu negocio</span>
+            </div>
+          </div>
+          <div class="hero-decor" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+    <a class="scroll-indicator" href="#nosotros" (click)="onNavigate($event, 'nosotros')" aria-label="Ir a la sección Nosotros">
+      <span class="scroll-mouse" aria-hidden="true"><span class="scroll-wheel"></span></span>
+      <span class="scroll-text">Descubrir</span>
+    </a>
+  </section>

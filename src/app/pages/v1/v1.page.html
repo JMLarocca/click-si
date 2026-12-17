@@ -1,0 +1,17 @@
+<app-v1-header
+  [activeSection]="activeSection()"
+  [scrolled]="scrolled()"
+  [menuOpen]="menuOpen()"
+  (navigate)="onNavigate($event)"
+  (menuToggle)="toggleMenu()"
+/>
+
+<main>
+  <app-v1-hero (navigate)="onNavigate($event)" />
+  <app-v1-services [services]="services" />
+  <app-v1-about [pillars]="pillars" />
+  <app-v1-cta (navigate)="onNavigate($event)" />
+  <app-v1-contact />
+</main>
+
+<app-v1-footer [year]="currentYear" (navigate)="onNavigate($event)" />

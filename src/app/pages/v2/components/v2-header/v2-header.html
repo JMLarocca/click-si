@@ -1,0 +1,43 @@
+<!-- HEADER -->
+<header class="site-header" [class.scrolled]="scrolled()" [class.menu-open]="menuOpen()">
+  <div class="container header-inner">
+    <a class="brand" href="#inicio" aria-label="Click-SI - Ir al inicio" (click)="onNavigate($event, 'inicio')">
+      <img src="assets/image/click-si.png" alt="Click-SI Soluciones Informáticas" class="brand-logo" width="44" height="44" />
+      <span class="brand-name">Click<span class="brand-accent">-SI</span></span>
+    </a>
+
+    <button
+      class="menu-toggle"
+      type="button"
+      (click)="menuToggle.emit()"
+      [attr.aria-expanded]="menuOpen()"
+      aria-controls="primary-nav"
+      aria-label="Abrir menú"
+    >
+      <span class="menu-bar"></span>
+      <span class="menu-bar"></span>
+      <span class="menu-bar"></span>
+    </button>
+
+    <nav class="main-nav" id="primary-nav" aria-label="Navegación principal">
+      <ul class="nav-list">
+        @for (item of navItems(); track item.id) {
+          <li>
+            <a
+              class="nav-link"
+              [class.active]="activeSection() === item.id"
+              [href]="'#' + item.id"
+              (click)="onNavigate($event, item.id)"
+            >{{ item.label }}</a>
+          </li>
+        }
+        <li class="nav-cta-wrap">
+          <a class="btn-primary" href="#contacto" (click)="onNavigate($event, 'contacto')">
+            <span>Hablemos</span>
+            <span class="icon icon-arrow-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="1em" height="1em" aria-hidden="true"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>

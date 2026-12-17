@@ -1,0 +1,90 @@
+<div class="home">
+  <header class="home-header">
+    <div class="home-container home-header-inner">
+      <div class="home-brand">
+        <span class="home-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="12" height="12" rx="2" fill="#1A9A8C"/>
+            <rect x="18" y="2" width="12" height="12" rx="2" fill="#1A9A8C" fill-opacity="0.35"/>
+            <rect x="2" y="18" width="12" height="12" rx="2" fill="#1A9A8C" fill-opacity="0.35"/>
+            <rect x="18" y="18" width="12" height="12" rx="2" fill="#1A9A8C"/>
+          </svg>
+        </span>
+        <span class="home-brand-name">clicksi</span>
+      </div>
+      <p class="home-header-note">Selector de propuestas</p>
+    </div>
+  </header>
+
+  <main class="home-main">
+    <section class="home-hero">
+      <div class="home-container">
+        <p class="home-kicker"><span class="home-kicker-line" aria-hidden="true"></span><span>Clicksi web</span></p>
+        <h1 class="home-title">Versiones de la nueva página.</h1>
+        <p class="home-lead">
+          Un espacio para explorar distintas direcciones de diseño para Clicksi.
+          Elegí una versión para verla en detalle.
+        </p>
+      </div>
+    </section>
+
+    <section class="home-versions">
+      <div class="home-container">
+        <div class="versions-grid">
+          @for (version of versions; track version.id) {
+            <a class="version-card" [class.is-muted]="version.accent === 'neutral'" [routerLink]="version.path">
+              <div class="version-card-top">
+                <span class="version-label">{{ version.label }}</span>
+                <span class="version-status" [class.status-ready]="version.status === 'Lista'" [class.status-wip]="version.status !== 'Lista'">
+                  {{ version.status }}
+                </span>
+              </div>
+
+              <div class="version-preview" [class.preview-teal]="version.accent === 'teal'" [class.preview-neutral]="version.accent === 'neutral'" [class.preview-red]="version.accent === 'red'" aria-hidden="true">
+                <div class="preview-ui">
+                  <div class="preview-nav">
+                    <span class="p-dot"></span>
+                    <span class="p-line"></span>
+                    <span class="p-line short"></span>
+                  </div>
+                  <div class="preview-body">
+                    <div class="preview-hero-block">
+                      <span class="p-bar"></span>
+                      <span class="p-bar mid"></span>
+                      <span class="p-bar small"></span>
+                    </div>
+                    <div class="preview-side-block">
+                      <span class="p-box"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="version-body">
+                <h2 class="version-title">{{ version.title }}</h2>
+                <p class="version-description">{{ version.description }}</p>
+              </div>
+
+              <div class="version-footer">
+                <span class="version-cta">
+                  <span>{{ version.status === 'Lista' ? 'Ver versión' : 'Abrir borrador' }}</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span class="version-id">{{ version.id }}</span>
+              </div>
+            </a>
+          }
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="home-footer">
+    <div class="home-container home-footer-inner">
+      <span class="home-footer-brand">clicksi</span>
+      <span class="home-footer-copy">Entorno de revisión de diseño</span>
+    </div>
+  </footer>
+</div>

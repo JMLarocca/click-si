@@ -1,0 +1,21 @@
+<div class="v2-page">
+  <app-v2-header
+    [navItems]="navItems"
+    [activeSection]="activeSection()"
+    [scrolled]="scrolled()"
+    [menuOpen]="menuOpen()"
+    (navigate)="onNavigate($event)"
+    (menuToggle)="toggleMenu()"
+  />
+
+  <main>
+    <app-v2-hero (navigate)="onNavigate($event)" />
+    <app-v2-about />
+    <app-v2-services [services]="services" />
+    <app-v2-solutions [solutions]="solutions" [steps]="steps" />
+    <app-v2-cta (navigate)="onNavigate($event)" />
+    <app-v2-contact />
+  </main>
+
+  <app-v2-footer [navItems]="navItems" [year]="currentYear" (navigate)="onNavigate($event)" />
+</div>
